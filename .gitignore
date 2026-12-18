@@ -53,3 +53,11 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# st build artifacts
+/st
+config.h
+
+# patch leftovers
+*.orig
+*.rej
