@@ -5,7 +5,7 @@
  *
  * font: see http://freedesktop.org/software/fontconfig/fontconfig-user.html
  */
-static char *font = "JetBrainsMonoNL Nerd Font Mono:pixelsize=17:antialias=true:hinting=true:hintstyle=hintslight";
+static char *font = "JetBrainsMonoNL Nerd Font Mono:pixelsize=19:antialias=true:hinting=true:hintstyle=hintslight";
 static int borderpx = 8;
 
 /* How to align the content in the window when the size of the terminal

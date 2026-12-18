@@ -18,13 +18,13 @@ Xft.lcdfilter:	lcddefault
 ! 主字体对齐 wezterm：JetBrainsMonoNL Nerd Font Mono, 13px
 ! CJK 回退交给 fontconfig（想固定用 Sarasa Term SC / Noto Sans CJK SC 就写
 ! ~/.config/fontconfig/fonts.conf 的 prefer）
-st.font:        JetBrainsMonoNL Nerd Font Mono:style:regular:pixelsize=17:antialias=true:hinting=true:hintstyle=hintslight
+st.font:        JetBrainsMonoNL Nerd Font Mono:style:regular:pixelsize=19:antialias=true:hinting=true:hintstyle=hintslight
 
 ! ---------- 窗口 ----------
 ! 内边距：alacritty 2 / wezterm 10，这里折中 8
 st.borderpx:    8
 ! 透明度：当前没跑 picom，保持 1.0；起了合成器后可改成 0.92 左右
-st.alpha:       1.0
+st.alpha:       0.92
 ! 终端类型对齐 alacritty/wezterm，SSH 过去不会缺 terminfo
 st.termname:    xterm-256color
 
