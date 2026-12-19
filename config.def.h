@@ -120,7 +120,7 @@ char *termname = "xterm-256color";
 unsigned int tabspaces = 8;
 
 /* bg opacity */
-float alpha = 1.0;
+float alpha = 0.80;
 
 /*
  * Whether to use pixel geometry or cell geometry
